@@ -42,6 +42,7 @@ import Billing from "layouts/billing";
 import RTL from "layouts/rtl";
 import Notifications from "layouts/notifications";
 import Profile from "layouts/profile";
+import Investments from "layouts/investments";
 import SignIn from "layouts/authentication/sign-in";
 import SignUp from "layouts/authentication/sign-up";
 
@@ -56,6 +57,14 @@ const routes = [
     icon: <Icon fontSize="small">dashboard</Icon>,
     route: "/dashboard",
     component: <Dashboard />,
+  },
+  {
+    type: "collapse",
+    name: "Investimentos B3",
+    key: "investments",
+    icon: <Icon fontSize="small">show_chart</Icon>,
+    route: "/investments",
+    component: <Investments />,
   },
   {
     type: "collapse",
